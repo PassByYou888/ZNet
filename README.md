@@ -52,12 +52,10 @@ ZNet的主要定位是对SaaS,p2pVM,IOT,大数据存储IO,现役项目群,提供
 - fpc = fpc编译器支持该三方通讯库
 - n/a = dcc/fpc编译器均无法支持该三方通讯库
 
-| 测试架构   | Cross | synapse | indy | ICS | ICSV9 | DIOCP |
-| ------- | :------: | :------: | :------: | :------: | :------: | :------: |
-| x86  | dcc | dcc | dcc | dcc | dcc | dcc |
-| x64  | dcc | dcc | dcc | dcc | dcc | dcc |
-| ARM  | fpc | fpc | fpc | n/a | n/a | n/a |
-| MIPS  | fpc | fpc | fpc | n/a | n/a | n/a |
+- **x86** — Cross、synapse、indy、ICS、ICSV9、DIOCP 均为 dcc
+- **x64** — Cross、synapse、indy、ICS、ICSV9、DIOCP 均为 dcc
+- **ARM** — Cross、synapse、indy 为 fpc；ICS、ICSV9、DIOCP 为 n/a
+- **MIPS** — Cross、synapse、indy 为 fpc；ICS、ICSV9、DIOCP 为 n/a
 
 ## 多系统的通讯接口建议
 
@@ -68,16 +66,14 @@ ZNet的主要定位是对SaaS,p2pVM,IOT,大数据存储IO,现役项目群,提供
 - NR = 服务端不支持该平台
 - NC = 客户端端不支持该平台
 
-| 测试架构   | Cross | synapse | indy | ICS | ICSV9 | DIOCP |
-| ------- | :------: | :------: | :------: | :------: | :------: | :------: |
-| linux(FPC)  | RS/CC | CR/RC | NR/NC | NR/NC | NR/NC | NR/NC |
-| win7  | RS/RC | CR/CC | CR/CC | CR/CC| CR/CC | CR/CC |
-| win10  | RS/RC | CR/CC | CR/CC | CR/CC| CR/CC | CR/CC |
-| win2019  | RS/RC | CR/CC | CR/CC | CR/CC| CR/CC | CR/CC |
-| win2022  | RS/RC | CR/CC | CR/CC | CR/CC| CR/CC | CR/CC |
-| 国产L(FPC)  | CR/CC | RS/RC | NR/NC | NR/NC | NR/NC | NR/NC |
-| Android  | RS/RC | NR/NC | CR/CC | NR/NC | NR/NC | NR/NC |
-| OSX/IOS  | NR/NC | NR/NC | RS/RC | NR/NC | NR/NC | NR/NC |
+- **linux(FPC)** — Cross RS/CC、synapse CR/RC、indy NR/NC、ICS NR/NC、ICSV9 NR/NC、DIOCP NR/NC
+- **win7** — Cross RS/RC、synapse CR/CC、indy CR/CC、ICS CR/CC、ICSV9 CR/CC、DIOCP CR/CC
+- **win10** — Cross RS/RC、synapse CR/CC、indy CR/CC、ICS CR/CC、ICSV9 CR/CC、DIOCP CR/CC
+- **win2019** — Cross RS/RC、synapse CR/CC、indy CR/CC、ICS CR/CC、ICSV9 CR/CC、DIOCP CR/CC
+- **win2022** — Cross RS/RC、synapse CR/CC、indy CR/CC、ICS CR/CC、ICSV9 CR/CC、DIOCP CR/CC
+- **国产L(FPC)** — Cross CR/CC、synapse RS/RC、indy NR/NC、ICS NR/NC、ICSV9 NR/NC、DIOCP NR/NC
+- **Android** — Cross RS/RC、synapse NR/NC、indy CR/CC、ICS NR/NC、ICSV9 NR/NC、DIOCP NR/NC
+- **OSX/IOS** — Cross NR/NC、synapse NR/NC、indy RS/RC、ICS NR/NC、ICSV9 NR/NC、DIOCP NR/NC
 
 
 ### 关于项目堆大
@@ -85,7 +81,7 @@ ZNet的主要定位是对SaaS,p2pVM,IOT,大数据存储IO,现役项目群,提供
 很多开源项目看似都很简单易懂,在真实的服务器项目中,规模也许会比开源项目大上100倍.从量变到质变,规模上升100倍,就不再是常规技术方案了.
 
 很多人做服务器是调度数据库+通讯系统,如果是做web,服务器还会包含设计ui系统.如果项目规模很小:通讯频率低+通讯数据量小,这种服务器怎么做都没有问题.
-	
+
 当服务器规模开始偏大:通讯频率高+通讯数据量大,将会面临:围绕硬件编程.
 
 6核12超线和128核256超线,这在硬件定位上是不一样的,它会影响线程和服务器的设计模型,6核规格硬件几乎无法开出并行程序模型,那怕一个环节开出并行for,也许整个服务器都会受牵连,6核的只能开出常规线程对特别繁重的计算环节跑线程分载.当服务器运行于128核平台时,就没有cpu计算资源的问题了,而是合理安排计算资源,例如,4线程的并行计算,有时候会比使用40个线程速度更快.最后是系统瓶颈,在不使用三方线程支持库情况下,win系统的单进程最多只能同时使用64个超线,只有挂载了TBB这类库以后,才能同时使用256个超线.全线程,部分线程,单线程,这种服务器在设计之初定位就已经完全不一样.服务器程序的中心是围绕不同时代的硬件趋势,最大的道理硬件平台,框架设计环节是小道,只有明确了围绕硬件为中心,再来做服务器设计和编程,这才是正确的路线.

@@ -56,12 +56,10 @@ Please refer to the reference manual for details https://zpascal.net/ZNet_Manual
 - Fpc=The fpc compiler supports this third-party communication library
 - N/a=The dcc/fpc compiler cannot support this third-party communication library
 
-| test   | Cross | synapse | indy | ICS | ICSV9 | DIOCP |
-| ------- | :------: | :------: | :------: | :------: | :------: | :------: |
-| x86  | dcc | dcc | dcc | dcc | dcc | dcc |
-| x64  | dcc | dcc | dcc | dcc | dcc | dcc |
-| ARM  | fpc | fpc | fpc | n/a | n/a | n/a |
-| MIPS  | fpc | fpc | fpc | n/a | n/a | n/a |
+- **x86** — Cross, synapse, indy, ICS, ICSV9, DIOCP: all dcc
+- **x64** — Cross, synapse, indy, ICS, ICSV9, DIOCP: all dcc
+- **ARM** — Cross, synapse, indy: fpc; ICS, ICSV9, DIOCP: n/a
+- **MIPS** — Cross, synapse, indy: fpc; ICS, ICSV9, DIOCP: n/a
 
 
 ## Recommendations for communication interfaces for multiple systems
@@ -73,16 +71,14 @@ Please refer to the reference manual for details https://zpascal.net/ZNet_Manual
 - NR=The server does not support this platform
 - NC=The client does not support this platform
 
-| test   | Cross | synapse | indy | ICS | ICSV9 | DIOCP |
-| ------- | :------: | :------: | :------: | :------: | :------: | :------: |
-| linux(FPC)  | RS/CC | CR/RC | NR/NC | NR/NC | NR/NC | NR/NC |
-| win7  | RS/RC | CR/CC | CR/CC | CR/CC| CR/CC | CR/CC |
-| win10  | RS/RC | CR/CC | CR/CC | CR/CC| CR/CC | CR/CC |
-| win2019  | RS/RC | CR/CC | CR/CC | CR/CC| CR/CC | CR/CC |
-| win2022  | RS/RC | CR/CC | CR/CC | CR/CC| CR/CC | CR/CC |
-| CN-Linux(FPC)  | CR/CC | RS/RC | NR/NC | NR/NC | NR/NC | NR/NC |
-| Android  | RS/RC | NR/NC | CR/CC | NR/NC | NR/NC | NR/NC |
-| OSX/IOS  | NR/NC | NR/NC | RS/RC | NR/NC | NR/NC | NR/NC |
+- **linux(FPC)** — Cross RS/CC, synapse CR/RC, indy NR/NC, ICS NR/NC, ICSV9 NR/NC, DIOCP NR/NC
+- **win7** — Cross RS/RC, synapse CR/CC, indy CR/CC, ICS CR/CC, ICSV9 CR/CC, DIOCP CR/CC
+- **win10** — Cross RS/RC, synapse CR/CC, indy CR/CC, ICS CR/CC, ICSV9 CR/CC, DIOCP CR/CC
+- **win2019** — Cross RS/RC, synapse CR/CC, indy CR/CC, ICS CR/CC, ICSV9 CR/CC, DIOCP CR/CC
+- **win2022** — Cross RS/RC, synapse CR/CC, indy CR/CC, ICS CR/CC, ICSV9 CR/CC, DIOCP CR/CC
+- **CN-Linux(FPC)** — Cross CR/CC, synapse RS/RC, indy NR/NC, ICS NR/NC, ICSV9 NR/NC, DIOCP NR/NC
+- **Android** — Cross RS/RC, synapse NR/NC, indy CR/CC, ICS NR/NC, ICSV9 NR/NC, DIOCP NR/NC
+- **OSX/IOS** — Cross NR/NC, synapse NR/NC, indy RS/RC, ICS NR/NC, ICSV9 NR/NC, DIOCP NR/NC
 
 ### About Project Stacking
 
