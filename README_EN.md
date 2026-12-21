@@ -116,11 +116,11 @@ Command line format prp.exe "- D: c: myproj "
 The PRP program defaults to turning on parallel mode. If the machine configuration is not sufficient to turn off parallel, the model will take longer to process the code
 Command line format prp.exe - P: OFF "- D: c: myproj "
 After upgrading, if you find yourself not accustomed to or unwilling to use ZNet, you can choose to downgrade the project and code of c: myproj to ZServer4D
-Command line format prp.exe -R "-D:c:\myproj"
+Command line format prp.exe -R "-D:<workspace>"
 Description - R switch represents reverse rewrite
 
 By analogy, we can also use prp to directly downgrade ZNet to ZServer4D and then overwrite ZServer4D in the copy process
-Command line format prp.exe -R "-D:c:\ZNet"
+Command line format prp.exe -R "-D:<workspace>"
 ```
 
 

@@ -108,18 +108,18 @@ ZNet的主要定位是对SaaS,p2pVM,IOT,大数据存储IO,现役项目群,提供
 ```
 在 https://github.com/PassByYou888/ZNet/releases 找prp程序
 
-把c:\myproj\目录的中所有delphi/fpc工程和代码统一升级成使用Znet库,包括.pas .inc .dfm .fmx .dpr .lpr
-命令行格式 prp.exe "-D:c:\myproj\"
+把<workspace>\目录的中所有delphi\fpc工程和代码统一升级成使用Znet库,包括.pas .inc .dfm .fmx .dpr .lpr
+命令行格式 prp.exe "-D:<workspace>\"
 
 prp程序默认会打开并行方式,如果机器配置不够关闭并行,模型处理代码的时间更久
-命令行格式 prp.exe -P:OFF "-D:c:\myproj\"
+命令行格式 prp.exe -P:OFF "-D:<workspace>\"
 
-在升级后发现不习惯,或则不愿意使用ZNet,可以选择把c:\myproj\的工程和代码降级到ZServer4D
-命令行格式 prp.exe -R "-D:c:\myproj\"
+在升级后发现不习惯,或则不愿意使用ZNet,可以选择把<workspace>\的工程和代码降级到ZServer4D
+命令行格式 prp.exe -R "-D:<workspace>\"
 说明 -R 开关表示反向重写
 
 依次类推,我们也可以使用prp把ZNet直接降级成ZServer4D然后在copy过去覆盖ZServer4D
-命令行格式 prp.exe -R "-D:c:\ZNet\"
+命令行格式 prp.exe -R "-D:<workspace>\"
 ```
 
 **编译prp程序**
