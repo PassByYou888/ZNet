@@ -135,3 +135,21 @@ In the future, I will create a special project to explain the modeling method of
 ```
 
 by.qq600585
+
+---
+
+## Technology Systems
+
+Classified by source files:
+
+- Server stack: Network & I/O Engine (S03), Classic ZNet Networking (S04), C4 Server (S05)
+- Core Library (S01)
+- Object Data & Storage (S02)
+
+## Code Statistics
+
+- Code lines (non-empty, non-comment): 767,236
+- Physical lines: 1,050,370
+- Code files: 1,232
+- Language breakdown: Pascal 758,494 (98.9%); C/C++ 8,197 (1.1%); ASM 415 (0.1%); Shell/Bat/PS 130 (0.0%)
+- Counting rules: code lines are non-empty, non-comment lines; binaries and form/project descriptor files are excluded.
