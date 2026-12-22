@@ -29,6 +29,8 @@ Under the long-term accumulation of updates, ZServer4D needs to be compatible wi
 
 In January 2022, I used mechanized modeling technology to upgrade a large project group and ZServer4D. Simply put, I created a code machine and then upgraded ZServer4D and the project group on a large scale. Currently, I have completed all the compilation and testing work
 
+---
+
 ## Technical positioning of ZNet
 
 - ZNet believes that programming should follow computer science. ZNet does not play with concepts and designs, and all problems are solved using the simplest methods: algorithm+mechanism+API=solve
@@ -52,6 +54,8 @@ Please refer to the reference manual for details https://zpascal.net/ZNet_Manual
 - Compared to ZServer4D, the high traffic processing capacity is increased by 20 times and upward
 - Communication programs built with fpc can also have ultra-high traffic and large server architecture capabilities on the IOT platform
 
+---
+
 ## Target architecture executable testing and network driven
 
 - Dcc=The dcc compiler supports this third-party communication library
@@ -63,6 +67,7 @@ Please refer to the reference manual for details https://zpascal.net/ZNet_Manual
 - **ARM** — Cross, synapse, indy: fpc; ICS, ICSV9, DIOCP: n/a
 - **MIPS** — Cross, synapse, indy: fpc; ICS, ICSV9, DIOCP: n/a
 
+---
 
 ## Recommendations for communication interfaces for multiple systems
 
@@ -140,6 +145,12 @@ by.qq600585
 
 ---
 
+## Dependencies
+
+- This repository is a standalone project and declares no mandatory dependency on other repositories in the family; toolchains, third-party components, models and other build/runtime requirements are described in the corresponding sections above.
+
+---
+
 ## Technology Systems
 
 Classified by source files:
@@ -147,6 +158,8 @@ Classified by source files:
 - Server stack: Network & I/O Engine (S03), Classic ZNet Networking (S04), C4 Server (S05)
 - Core Library (S01)
 - Object Data & Storage (S02)
+
+---
 
 ## Code Statistics
 
@@ -169,3 +182,9 @@ Classified by source files:
 - DeepSeek (deepseek-v4-pro daytime): about ¥4,520 ($637)
 - Claude (Claude Sonnet 5.5/5.6): about ¥9,726 ($1,370)
 - GPT (GPT-6.2 Sol): about ¥9,726 ($1,370)
+
+---
+
+## About the author
+
+**Lao Zhang (QQ: 600585)** — independent developer (PassByYou888), maintaining the Z-family open-source projects. Projects and feedback: <https://github.com/PassByYou888>.

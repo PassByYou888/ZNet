@@ -24,6 +24,8 @@ ZServer4D在长期更新积累下,因为需要兼容许多项目群,导致了项
 
 在2022年1月,我用机器化模型技术,对庞大的项目群,以及ZServer4D做了一次升级,简单来说,就是创造代码机器,然后大规模升级ZServer4D和项目群.目前,我已经完成了所有的编译和测试工作.
 
+---
+
 ## ZNet的技术定位
 
 - ZNet认为编程就应该遵重计算机理,ZNet不玩概念和设计,一切问题都用最朴实的办法解决:算法+机理+API=solve
@@ -48,6 +50,8 @@ ZNet的主要定位是对SaaS,p2pVM,IOT,大数据存储IO,现役项目群,提供
 - 高流量处理能力相比ZServer4D提升20倍向上
 - 用fpc构建的通讯程序在IOT平台也可以具有超高流量和大型服务器架构能力
 
+---
+
 ## 目标架构可执行测试与网络驱动
 
 - dcc = dcc编译器支持该三方通讯库
@@ -58,6 +62,8 @@ ZNet的主要定位是对SaaS,p2pVM,IOT,大数据存储IO,现役项目群,提供
 - **x64** — Cross、synapse、indy、ICS、ICSV9、DIOCP 均为 dcc
 - **ARM** — Cross、synapse、indy 为 fpc；ICS、ICSV9、DIOCP 为 n/a
 - **MIPS** — Cross、synapse、indy 为 fpc；ICS、ICSV9、DIOCP 为 n/a
+
+---
 
 ## 多系统的通讯接口建议
 
@@ -132,6 +138,8 @@ prp程序位于 ZNet\Tools\PascalUnitRewriteTool
 PascalRewriteModel.dproj是prp的建模工具,都可以编译通过,本文档暂时不提供建模指南,请大家暂时自行摸索
 后续我会专门开个项目讲解PascalRewrite模型的建模方法
 ```
+
+---
 
 ## 最新更新日志
 
@@ -653,6 +661,13 @@ myClient "Tunnel('127.0.0.1','9188','DP|myService')"
 
 ---
 
+## 项目依赖关系
+
+- 构建与运行所需的工具链、第三方组件与模型等依赖见上文对应章节。
+- 相关仓库与项目：[Z-AI1.4](https://github.com/PassByYou888/Z-AI1.4)。
+
+---
+
 ## 技术体系构成
 
 按项目源码文件归类：
@@ -660,6 +675,8 @@ myClient "Tunnel('127.0.0.1','9188','DP|myService')"
 - 服务器体系：网络底层与 IO 引擎（S03）、传统 ZNet 直连网络（S04）、C4 服务器（S05）
 - 基础库体系（S01）
 - 对象数据与存储体系（S02）
+
+---
 
 ## 代码量统计
 
@@ -682,3 +699,9 @@ myClient "Tunnel('127.0.0.1','9188','DP|myService')"
 - DeepSeek（deepseek-v4-pro 白天价）：约 ¥4,520（$637）
 - Claude（Claude Sonnet 5.5/5.6）：约 ¥9,726（$1,370）
 - GPT（GPT-6.2 Sol）：约 ¥9,726（$1,370）
+
+---
+
+## 关于作者
+
+**老张（QQ: 600585）** — 独立开发者（PassByYou888），长期维护 Z 系开源项目。项目与反馈：<https://github.com/PassByYou888>。
